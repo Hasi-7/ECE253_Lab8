@@ -38,5 +38,6 @@ CHECK_TIMER:
     andi s2, s2, 0xFF
     sw s2, 0(s0)
     j LOOP
+    
 END: j END
     
